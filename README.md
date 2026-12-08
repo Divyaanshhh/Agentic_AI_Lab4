@@ -1,9 +1,6 @@
 # Lab 4: Building a Semantic Kernel Service Wrapper with Function Chains
 
-**Student Name:** Divyansh Malik  
-**Registration Number:** 24215229  
-**Course:** B.Sc. Data Science – Third Year  
-**Repository:** `Agentic_AI_Lab4`
+
 
 ---
 
