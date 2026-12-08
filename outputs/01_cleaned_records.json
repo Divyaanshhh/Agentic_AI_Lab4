@@ -1,0 +1,169 @@
+{
+  "cleaning_summary": {
+    "total_records": 20,
+    "missing_values_imputed": 2,
+    "out_of_range_scores_clipped": 1
+  },
+  "records": [
+    {
+      "student_id": 2401,
+      "name": "Aarav Sharma",
+      "math": 88.0,
+      "python": 92.0,
+      "data_science": 90,
+      "attendance_pct": 94
+    },
+    {
+      "student_id": 2402,
+      "name": "Diya Patel",
+      "math": 74.0,
+      "python": 81.0,
+      "data_science": 79,
+      "attendance_pct": 88
+    },
+    {
+      "student_id": 2403,
+      "name": "Rohan Verma",
+      "math": 42.0,
+      "python": 38.0,
+      "data_science": 45,
+      "attendance_pct": 62
+    },
+    {
+      "student_id": 2404,
+      "name": "Ananya Iyer",
+      "math": 95.0,
+      "python": 97.0,
+      "data_science": 93,
+      "attendance_pct": 98
+    },
+    {
+      "student_id": 2405,
+      "name": "Kabir Nair",
+      "math": 76.0,
+      "python": 68.0,
+      "data_science": 72,
+      "attendance_pct": 80
+    },
+    {
+      "student_id": 2406,
+      "name": "Meera Joshi",
+      "math": 61.0,
+      "python": 59.0,
+      "data_science": 64,
+      "attendance_pct": 76
+    },
+    {
+      "student_id": 2407,
+      "name": "Vikram Rao",
+      "math": 35.0,
+      "python": 41.0,
+      "data_science": 39,
+      "attendance_pct": 55
+    },
+    {
+      "student_id": 2408,
+      "name": "Sneha Kulkarni",
+      "math": 83.0,
+      "python": 86.0,
+      "data_science": 89,
+      "attendance_pct": 91
+    },
+    {
+      "student_id": 2409,
+      "name": "Arjun Mehta",
+      "math": 78.0,
+      "python": 79.0,
+      "data_science": 75,
+      "attendance_pct": 85
+    },
+    {
+      "student_id": 2410,
+      "name": "Pooja Reddy",
+      "math": 91.0,
+      "python": 89.0,
+      "data_science": 94,
+      "attendance_pct": 96
+    },
+    {
+      "student_id": 2411,
+      "name": "Siddharth Das",
+      "math": 54.0,
+      "python": 49.0,
+      "data_science": 52,
+      "attendance_pct": 70
+    },
+    {
+      "student_id": 2412,
+      "name": "Neha Gupta",
+      "math": 67.0,
+      "python": 73.0,
+      "data_science": 70,
+      "attendance_pct": 82
+    },
+    {
+      "student_id": 2413,
+      "name": "Karan Malhotra",
+      "math": 100.0,
+      "python": 85.0,
+      "data_science": 80,
+      "attendance_pct": 90
+    },
+    {
+      "student_id": 2414,
+      "name": "Ishita Bose",
+      "math": 79.0,
+      "python": 84.0,
+      "data_science": 82,
+      "attendance_pct": 89
+    },
+    {
+      "student_id": 2415,
+      "name": "Aditya Menon",
+      "math": 46.0,
+      "python": 44.0,
+      "data_science": 48,
+      "attendance_pct": 66
+    },
+    {
+      "student_id": 2416,
+      "name": "Riya Kapoor",
+      "math": 92.0,
+      "python": 94.0,
+      "data_science": 91,
+      "attendance_pct": 95
+    },
+    {
+      "student_id": 2417,
+      "name": "Devansh Singh",
+      "math": 58.0,
+      "python": 62.0,
+      "data_science": 60,
+      "attendance_pct": 74
+    },
+    {
+      "student_id": 2418,
+      "name": "Tanya Chawla",
+      "math": 85.0,
+      "python": 88.0,
+      "data_science": 87,
+      "attendance_pct": 93
+    },
+    {
+      "student_id": 2419,
+      "name": "Harsh Vardhan",
+      "math": 33.0,
+      "python": 29.0,
+      "data_science": 36,
+      "attendance_pct": 52
+    },
+    {
+      "student_id": 2420,
+      "name": "Nandini Rao",
+      "math": 76.0,
+      "python": 79.0,
+      "data_science": 81,
+      "attendance_pct": 87
+    }
+  ]
+}
